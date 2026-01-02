@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Are Modern Metal Railings Safe? What Homeowners Should Know</title>
+    <meta name="description" content="Modern metal railings are not only stylish but also highly safe when properly designed and installed. One of the biggest advantages of metal railings is their strength.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #FAF7F2;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(139, 21, 56, 0.15);
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+            border-bottom: 2px solid #D4AF87;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(212, 175, 135, 0.4);
+            border: 3px solid #D4AF87;
+        }
+
+        .brand-name {
+            color: #8B1538;
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-phone {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 4px 15px rgba(212, 175, 135, 0.4);
+        }
+
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.6);
+        }
+
+        .btn-website {
+            background: transparent;
+            color: #D4AF87;
+            border: 2px solid #D4AF87;
+        }
+
+        .btn-website:hover {
+            background: #D4AF87;
+            color: #2C2C2C;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #8B1538 0%, #6B0F2E 50%, #4A0A1F 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 135, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(212, 175, 135, 0.1) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #FAF7F2;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #D4AF87;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.5);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(212, 175, 135, 0.7);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #D4AF87;
+            border: 2px solid #D4AF87;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(212, 175, 135, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: #8B1538;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #6B0F2E;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text a {
+            color: #8B1538;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .about-text a:hover {
+            color: #D4AF87;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(139, 21, 56, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(139, 21, 56, 0.3);
+        }
+
+        /* Feature Image Section */
+        .feature-image-section {
+            padding: 0;
+            margin: 4rem 0;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            box-shadow: 0 10px 40px rgba(139, 21, 56, 0.2);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FAF7F2 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.1);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(212, 175, 135, 0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(139, 21, 56, 0.2);
+            border-color: #D4AF87;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #8B1538;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .service-card a {
+            color: #8B1538;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card a:hover {
+            color: #D4AF87;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.1);
+            border-left: 4px solid #D4AF87;
+            transition: all 0.3s ease;
+        }
+
+        .blog-article:hover {
+            box-shadow: 0 12px 35px rgba(139, 21, 56, 0.2);
+            transform: translateX(5px);
+        }
+
+        .blog-article h3 {
+            font-size: 1.8rem;
+            color: #8B1538;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .blog-article p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .blog-article a {
+            color: #8B1538;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .blog-article a:hover {
+            color: #D4AF87;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(139, 21, 56, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 6px 25px rgba(139, 21, 56, 0.15);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #8B1538 0%, #6B0F2E 100%);
+            color: #FAF7F2;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #6B0F2E 0%, #8B1538 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #D4AF87;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .location-content {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.2);
+            height: 500px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2C2C2C 0%, #1F1F1F 100%);
+            color: #FAF7F2;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(139, 21, 56, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(212, 175, 135, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-section {
+            text-align: center;
+        }
+
+        .footer-section h3 {
+            color: #D4AF87;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #FAF7F2;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            transition: all 0.3s ease;
+            margin: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            color: #D4AF87;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 135, 0.3);
+            color: #D4AF87;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content,
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="https://s.floomby.com/uploads/s/010126/z3jAvUsO.jpg?download=1&name=Screenshot-01-01-2026%2014:02:56.jpg" class="logo">
+                <div class="brand-name">Are Modern Metal Railings Safe? What Homeowners Should Know
+</div>
+            </div>
+            <div class="header-buttons">
+                <a href="tel:754-203-0442" class="btn-header btn-phone">Call: 754-203-0442</a>
+                <a href="https://modernrailingco.com/about" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Railing Contractor Services That Define Modern Design & Safety</h1>
+            <p class="hero-subheading">When homeowners and commercial property owners search for a reliable railing contractor, they are looking for more than just a functional barrier. They want safety, durability, modern design, affordability, and a contractor they can trust.</p>
+            <div class="hero-cta">
+                <a href="https://modernrailingco.com/contact" class="btn-hero btn-secondary">Contact us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate-on-scroll">
+        <h2 class="section-title">About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p><a href="https://modernrailingco.com/about">At MR Modern Aluminum & Glass Railings</a>
+we specialize in designing, fabricating, and installing high-quality modern railing systems that combine safety, durability, and contemporary style. As a trusted railing contractor, our mission is to deliver premium aluminum, glass, and metal railing solutions that enhance both residential and commercial properties.</p>
+                
+                <p>With a strong focus on craftsmanship and customer satisfaction, we have built a reputation as one of the best railing contractors for clients seeking modern, reliable, and visually striking railing systems. From concept to completion, our team is committed to precision, transparency, and long-lasting results.</p>
+                
+                <p>MR Modern Aluminum & Glass Railings is a dedicated team of skilled professionals with extensive experience in <a href="https://www.google.com/maps?cid=12432227336454014576">modern railing design</a>
+and installation. We understand that railings are more than just safety features—they are architectural elements that define the look and feel of a space.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://s.floomby.com/uploads/s/010126/sxOOWHkl.jpg?download=1&name=Screenshot-01-01-2026%2014:05:10.jpg">
+                
+                                <img src="https://s.floomby.com/uploads/s/010126/R0LKMsac.jpg?download=1&name=Screenshot-01-01-2026%2014:05:55.jpg">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate-on-scroll">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Railing Contractor
+</h3>
+                <p>MR Modern Aluminum & Glass Railings is a professional and experienced railing contractor providing high-quality railing solutions for both residential and commercial properties. We focus on safety, durability, and modern design to ensure every project meets the highest standards.</p>
+            </div>
+            <div class="service-card">
+                <h3>Best Railing Contractor
+</h3>
+                <p>When quality craftsmanship and attention to detail matter, MR Modern Aluminum & Glass Railings is recognized as the best railing contractor by homeowners and businesses alike. We use premium materials and proven installation methods to deliver railing systems that are both visually appealing and built to last.</p>
+            </div>
+            <div class="service-card">
+                <h3>Affordable Railing Contractor
+</h3>
+                <p>At MR Modern Aluminum & Glass Railings, we believe modern railing systems should be accessible to everyone. As an <a href="https://modernrailingco.com/about">affordable railing contractor</a>
+we offer cost-effective aluminum, glass, and metal railing solutions without compromising on safety or quality.</p>
+            </div>
+            <div class="service-card">
+                <h3>Railing Contractor Near Me
+</h3>
+                <p>If you are searching online for a railing contractor near me, MR Modern Aluminum & Glass Railings provides dependable local service with fast response times and professional installation. Our team understands local building requirements and delivers smooth, hassle-free project completion.</p>
+            </div>
+            <div class="service-card">
+                <h3>Modern Aluminum Railings
+</h3>
+                <p>Modern aluminum railings are lightweight, rust-resistant, and ideal for both indoor and outdoor spaces. MR Modern Aluminum & Glass Railings specializes in designing and installing <a href="https://www.google.com/maps?cid=12432227336454014576">modern aluminum railing</a>
+systems that enhance the appearance and safety of contemporary homes and commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <h3>Modern Glass Railings
+</h3>
+                <p>Modern glass railings are perfect for creating open, airy, and luxurious spaces. We specialize in affordable modern glass railing installations that provide safety without compromising style.</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+        <h2 class="section-title">Why Choose MR Modern Aluminum & Glass Railings?
+</h2>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>Experienced & Trusted Railing Contractor
+
+</h3>
+                <p>With years of hands-on experience, MR Modern Aluminum & Glass Railings has earned a strong reputation as a trusted and professional railing contractor. We understand <a href="https://modernrailingco.com/about">modern architectural requirements</a>
+and deliver railing systems that meet safety standards while enhancing the overall appearance of your property.</p>
+                
+                
+            </article>
+            <article class="blog-article">
+                <h3>Specialization in Modern Railing Systems
+</h3>
+                <p>We focus exclusively on modern aluminum railings, modern glass railings, and modern metal railings. This specialization allows us to offer the best modern aluminum railings and affordable modern glass railing solutions designed for today’s residential and commercial spaces.</p>
+                
+                
+            </article>
+            <article class="blog-article">
+                <h3>High-Quality Materials & Craftsmanship
+
+</h3>
+                <p>All of our railing systems are built using premium-grade aluminum, tempered safety glass, and durable metal components. Our attention to detail ensures every installation is strong, secure, and visually appealing, making us a preferred choice for clients seeking the best railing contractor.</p>
+                
+                
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="animate-on-scroll">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">What does a railing contractor do?
+</div>
+                <div class="faq-answer">
+                    <p>A <a href="https://www.google.com/maps?cid=12432227336454014576">railing contractor designs</a>
+fabricates, and installs safe and durable railing systems for residential and commercial properties, including modern aluminum, glass, and metal railings.</p>
+                    
+                    
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I choose the best railing contractor?
+</div>
+                <div class="faq-answer">
+                    <p>The best railing contractor offers experience, uses high-quality materials, follows safety codes, provides custom designs, and has transparent pricing and positive customer reviews.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are modern aluminum railings a good choice for homes?
+</div>
+                <div class="faq-answer">
+                    <p>Yes, modern aluminum railings are lightweight, rust-resistant, low maintenance, and ideal for both indoor and outdoor spaces, making them a popular modern solution.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are modern glass railings safe and affordable?
+</div>
+                <div class="faq-answer">
+                    <p>Modern glass railings are safe when made with tempered safety glass, and <a href="https://modernrailingco.com/about">affordable modern glass</a>
+railing options are available that meet safety standards without high costs.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Why search for a railing contractor near me?
+</div>
+                <div class="faq-answer">
+                    <p>Hiring a railing contractor near me ensures faster service, local code compliance, easier communication, and reliable installation of modern metal railings and other systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="animate-on-scroll">
+        <h2 class="section-title">Find Us on Google</h2>
+        <div class="location-content">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3577.680489112158!2d-80.2610131!3d26.272031300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa1f22dca8824a83%3A0xac8824e4cc3e0670!2sMR%20Modern%20Aluminum%20%26%20Glass%20Railings!5e0!3m2!1sen!2s!4v1767337317416!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><strong>MR Modern Aluminum & Glass Railings</strong></p>
+                <p>10100 W Sample Rd suite 206, Coral Springs, FL 33065</p>
+                <p><a href="tel:754-203-0442">754-203-0442</a></p>
+                <p><a href="https://modernrailingco.com/about" target="_blank">www.modernrailingco.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="https://modernrailingco.com/about">Railing Contractor</a>
+                <a href="https://modernrailingco.com/about">Best Railing Contractor</a>
+                <a href="https://modernrailingco.com/about">Affordable Railing Contractor</a>
+                <a href="https://modernrailingco.com/about">Railing Contractor Near Me</a>
+                <a href="https://modernrailingco.com/about">Modern Aluminum Railings</a>
+                <a href="https://modernrailingco.com/about">Best Modern Aluminum Railings</a>
+            </div>
+            <div class="footer-section">
+                <h3>About Our Modern Aluminum Railings</h3>
+                <p><a href="https://www.google.com/maps?cid=7764982672247753435">At MR Modern Aluminum & Glass Railings</a>
+our modern aluminum railings are designed to combine strength, durability, and style. Aluminum railings are a top choice for homeowners and businesses looking for a sleek, low-maintenance solution that complements contemporary architecture.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2022 Om wave. MR Modern Aluminum & Glass Railings
+</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Service Cards Stagger Animation
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
